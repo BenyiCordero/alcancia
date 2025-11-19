@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Alcancía Digital</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Alcancía</h1>
+            <div id="balance" class="balance">$0.00</div>
+        </header>
+
+        <main class="card">
+            <section>
+                <h2>Ahorra</h2>
+                <div id="moneyGrid" class="grid"></div>
+            </section>
+
+            <section class="controls">
+                <input id="customAmount" type="number" min="1" placeholder="Cantidad personalizada" />
+                <button id="btnAddCustom">Meter</button>
+
+                <input id="withdrawAmount" type="number" min="1" placeholder="Cantidad a retirar" />
+                <button id="btnWithdraw">Sacar</button>
+            </section>
+
+            <section class="summary">
+                <div>Total ahorrado: <span id="totalIn">$0.00</span></div>
+                <div>Total retirado: <span id="totalOut">$0.00</span></div>
+                <div>Movimientos: <span id="count">0</span></div>
+            </section>
+
+            <section>
+                <h2>Detalle de movimientos</h2>
+                <div id="movements" class="movements"></div>
+            </section>
+        </main>
+
+        <footer>
+            Monedas/billetes válidos: $1, $2, $5, $10, $20, $50, $100, $200, $500
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
